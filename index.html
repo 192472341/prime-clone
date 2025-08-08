@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PrimeLite - Your streaming destination">
+    <title>PrimeLite - Stream Movies & TV Shows</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Open index.html in browser to run -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">PrimeLite</div>
+            </div>
+            
+            <div class="nav-center">
+                <div class="search-container">
+                    <input type="search" class="search-input" placeholder="Search movies and TV shows" aria-label="Search content">
+                    <button class="search-btn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21.71,20.29,18,16.61A9,9,0,1,0,16.61,18l3.68,3.68a1,1,0,0,0,1.42,0A1,1,0,0,0,21.71,20.29ZM11,18a7,7,0,1,1,7-7A7,7,0,0,1,11,18Z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="nav-right">
+                <button class="watchlist-btn" aria-label="My Watchlist">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M19,7H16V6A4,4,0,0,0,8,6V7H5A1,1,0,0,0,5,9H6V19a3,3,0,0,0,3,3h6a3,3,0,0,0,3-3V9h1a1,1,0,0,0,0-2ZM10,6a2,2,0,0,1,4,0V7H10Zm6,13a1,1,0,0,1-1,1H9a1,1,0,0,1-1-1V9h8Z"/>
+                    </svg>
+                    Watchlist
+                </button>
+                <div class="profile-circle"></div>
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+        <div class="hero-background">
+            <div class="hero-content">
+                <h1 class="hero-title">The Future of Entertainment</h1>
+                <p class="hero-description">Experience premium streaming with thousands of movies and TV shows at your fingertips.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary hero-play-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8,5.14V19.14L19,12.14L8,5.14Z"/>
+                        </svg>
+                        Play Now
+                    </button>
+                    <button class="btn-secondary hero-info-btn">More Info</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Sections -->
+    <main class="main-content">
+        <section class="content-section">
+            <h2 class="section-title">Continue Watching</h2>
+            <div class="carousel-container" data-category="continue">
+                <button class="carousel-nav carousel-nav-prev" aria-label="Previous items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.41,16.59L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.59Z"/>
+                    </svg>
+                </button>
+                <div class="carousel" role="region" aria-label="Continue Watching carousel">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+                <button class="carousel-nav carousel-nav-next" aria-label="Next items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="carousel-container" data-category="trending">
+                <button class="carousel-nav carousel-nav-prev" aria-label="Previous items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.41,16.59L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.59Z"/>
+                    </svg>
+                </button>
+                <div class="carousel" role="region" aria-label="Trending Now carousel">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+                <button class="carousel-nav carousel-nav-next" aria-label="Next items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">Top Picks for You</h2>
+            <div class="carousel-container" data-category="recommended">
+                <button class="carousel-nav carousel-nav-prev" aria-label="Previous items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.41,16.59L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.59Z"/>
+                    </svg>
+                </button>
+                <div class="carousel" role="region" aria-label="Top Picks carousel">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+                <button class="carousel-nav carousel-nav-next" aria-label="Next items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2 class="section-title">PrimeLite Originals</h2>
+            <div class="carousel-container" data-category="originals">
+                <button class="carousel-nav carousel-nav-prev" aria-label="Previous items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.41,16.59L10.83,12L15.41,7.41L14,6L8,12L14,18L15.41,16.59Z"/>
+                    </svg>
+                </button>
+                <div class="carousel" role="region" aria-label="PrimeLite Originals carousel">
+                    <!-- Cards will be populated by JavaScript -->
+                </div>
+                <button class="carousel-nav carousel-nav-next" aria-label="Next items">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8.59,16.59L13.17,12L8.59,7.41L10,6L16,12L10,18L8.59,16.59Z"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Details Modal -->
+    <div class="modal-overlay" id="detailsModal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/>
+                </svg>
+            </button>
+            
+            <div class="modal-body">
+                <div class="modal-poster">
+                    <img id="modal-poster-img" src="" alt="">
+                    <div class="modal-play-overlay">
+                        <button class="modal-play-btn" aria-label="Play trailer">
+                            <svg width="60" height="60" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8,5.14V19.14L19,12.14L8,5.14Z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="modal-info">
+                    <h2 id="modal-title" class="modal-title"></h2>
+                    <div class="modal-meta">
+                        <span class="modal-year"></span>
+                        <span class="modal-rating"></span>
+                        <span class="modal-duration"></span>
+                    </div>
+                    <div class="modal-genres"></div>
+                    <p class="modal-description"></p>
+                    <div class="modal-cast">
+                        <h3>Cast</h3>
+                        <div class="cast-list"></div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-primary modal-action-play">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8,5.14V19.14L19,12.14L8,5.14Z"/>
+                            </svg>
+                            Play
+                        </button>
+                        <button class="btn-secondary modal-action-watchlist">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z"/>
+                            </svg>
+                            Add to Watchlist
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-trailer">
+                <video id="modal-video" controls style="display: none;">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="#" aria-label="Terms of Service">Terms of Service</a>
+                <a href="#" aria-label="Privacy Policy">Privacy Policy</a>
+                <a href="#" aria-label="Contact Support">Contact</a>
+                <a href="#" aria-label="Help Center">Help</a>
+            </div>
+            <p class="footer-copyright">&copy; 2025 PrimeLite. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mock Data -->
+    <script type="application/json" id="mock-data">
+    {
+        "continue": [
+            {
+                "id": 1,
+                "title": "Space Odyssey",
+                "year": 2023,
+                "rating": "8.5",
+                "genres": ["Sci-Fi", "Adventure"],
+                "cast": ["Alex Johnson", "Maria Garcia", "David Chen"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/1pdfLvkbY9ohJlCjQH2CZ6YMYpB.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/1pdfLvkbY9ohJlCjQH2CZ6YMYpB.jpg",
+                "trailer": null,
+                "description": "An epic journey through the cosmos that challenges our understanding of reality and existence.",
+                "duration": "2h 15m",
+                "progress": 65
+            },
+            {
+                "id": 2,
+                "title": "Mystery Harbor",
+                "year": 2022,
+                "rating": "7.8",
+                "genres": ["Mystery", "Thriller"],
+                "cast": ["Sarah Williams", "Tom Anderson", "Lisa Park"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/2hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/2hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "trailer": null,
+                "description": "A detective investigates a series of mysterious disappearances in a coastal town.",
+                "duration": "1h 55m",
+                "progress": 32
+            },
+            {
+                "id": 9,
+                "title": "Quantum Realm",
+                "year": 2023,
+                "rating": "8.9",
+                "genres": ["Sci-Fi", "Action"],
+                "cast": ["Chris Hemsworth", "Zoe Saldana", "Oscar Isaac"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/3hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/3hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "trailer": null,
+                "description": "A physicist discovers a way to manipulate quantum mechanics, leading to unexpected consequences.",
+                "duration": "2h 20m",
+                "progress": 78
+            },
+            {
+                "id": 10,
+                "title": "Desert Storm",
+                "year": 2022,
+                "rating": "7.6",
+                "genres": ["Action", "War"],
+                "cast": ["Idris Elba", "Charlize Theron", "John Boyega"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23654321'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Desert</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Storm</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23543210'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Desert Storm</text></svg>",
+                "trailer": null,
+                "description": "Elite soldiers navigate through hostile desert terrain on a classified mission.",
+                "duration": "1h 48m",
+                "progress": 15
+            }
+        ],
+        "trending": [
+            {
+                "id": 3,
+                "title": "Neon Dreams",
+                "year": 2024,
+                "rating": "9.1",
+                "genres": ["Cyberpunk", "Action"],
+                "cast": ["Jake Morrison", "Luna Kim", "Ryan Foster"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23456789'/><text x='150' y='225' text-anchor='middle' fill='white' font-size='20' font-family='Arial'>Neon Dreams</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23345678'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Neon Dreams</text></svg>",
+                "trailer": null,
+                "description": "In a dystopian future, a hacker fights against corporate control in a neon-lit cityscape.",
+                "duration": "2h 30m",
+                "progress": 0
+            },
+            {
+                "id": 4,
+                "title": "Wild Frontier",
+                "year": 2023,
+                "rating": "8.3",
+                "genres": ["Western", "Drama"],
+                "cast": ["Marcus Stone", "Elena Rodriguez", "Jack Miller"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23567890'/><text x='150' y='225' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Wild Frontier</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23456789'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Wild Frontier</text></svg>",
+                "trailer": null,
+                "description": "A tale of survival and justice in the untamed American frontier.",
+                "duration": "2h 05m",
+                "progress": 0
+            },
+            {
+                "id": 11,
+                "title": "Digital Uprising",
+                "year": 2024,
+                "rating": "8.8",
+                "genres": ["Thriller", "Cyberpunk"],
+                "cast": ["Margot Robbie", "Ryan Gosling", "Oscar Isaac"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23789456'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='16' font-family='Arial'>Digital</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='16' font-family='Arial'>Uprising</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23678345'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Digital Uprising</text></svg>",
+                "trailer": null,
+                "description": "Hackers fight against AI surveillance in a near-future dystopia.",
+                "duration": "2h 12m",
+                "progress": 0
+            },
+            {
+                "id": 12,
+                "title": "Midnight Express",
+                "year": 2023,
+                "rating": "9.0",
+                "genres": ["Action", "Thriller"],
+                "cast": ["Keanu Reeves", "Halle Berry", "Laurence Fishburne"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23123789'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='16' font-family='Arial'>Midnight</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='16' font-family='Arial'>Express</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23012678'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Midnight Express</text></svg>",
+                "trailer": null,
+                "description": "A high-speed chase across continents to stop an international conspiracy.",
+                "duration": "2h 25m",
+                "progress": 0
+            },
+            {
+                "id": 13,
+                "title": "Arctic Wolves",
+                "year": 2024,
+                "rating": "8.4",
+                "genres": ["Adventure", "Survival"],
+                "cast": ["Leonardo DiCaprio", "Tom Hardy", "Will Poulter"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23456789'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Arctic</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Wolves</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23345678'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Arctic Wolves</text></svg>",
+                "trailer": null,
+                "description": "Survivors must work together to escape the frozen wilderness.",
+                "duration": "1h 58m",
+                "progress": 0
+            },
+            {
+                "id": 14,
+                "title": "Stellar Horizon",
+                "year": 2024,
+                "rating": "9.2",
+                "genres": ["Sci-Fi", "Epic"],
+                "cast": ["Zendaya", "Timothée Chalamet", "Rebecca Ferguson"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23987654'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Stellar</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Horizon</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23876543'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Stellar Horizon</text></svg>",
+                "trailer": null,
+                "description": "Humanity's first interstellar colony faces an unknown alien threat.",
+                "duration": "2h 45m",
+                "progress": 0
+            }
+        ],
+        "recommended": [
+            {
+                "id": 5,
+                "title": "Ocean's Edge",
+                "year": 2023,
+                "rating": "8.7",
+                "genres": ["Adventure", "Family"],
+                "cast": ["Amy Chen", "Robert Taylor", "Sophie Brown"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23678901'/><text x='150' y='225' text-anchor='middle' fill='white' font-size='20' font-family='Arial'>Ocean's Edge</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23567890'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Ocean's Edge</text></svg>",
+                "trailer": null,
+                "description": "A family's adventure exploring the mysteries of the deep sea.",
+                "duration": "1h 45m",
+                "progress": 0
+            },
+            {
+                "id": 6,
+                "title": "City Lights",
+                "year": 2024,
+                "rating": "7.9",
+                "genres": ["Romance", "Drama"],
+                "cast": ["Chris Evans", "Emma Stone", "Michael B. Jordan"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23789012'/><text x='150' y='225' text-anchor='middle' fill='white' font-size='20' font-family='Arial'>City Lights</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23678901'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>City Lights</text></svg>",
+                "trailer": null,
+                "description": "Love blooms in the bustling streets of New York City.",
+                "duration": "1h 52m",
+                "progress": 0
+            },
+            {
+                "id": 15,
+                "title": "Shadow Protocol",
+                "year": 2023,
+                "rating": "8.1",
+                "genres": ["Spy", "Action"],
+                "cast": ["Tom Cruise", "Rebecca Ferguson", "Henry Cavill"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23234567'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Shadow</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Protocol</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23123456'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Shadow Protocol</text></svg>",
+                "trailer": null,
+                "description": "A secret agent uncovers a conspiracy that threatens global security.",
+                "duration": "2h 18m",
+                "progress": 0
+            },
+            {
+                "id": 16,
+                "title": "Emerald Coast",
+                "year": 2024,
+                "rating": "7.7",
+                "genres": ["Drama", "Romance"],
+                "cast": ["Ryan Reynolds", "Blake Lively", "Hugh Jackman"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23345678'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Emerald</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Coast</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23234567'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Emerald Coast</text></svg>",
+                "trailer": null,
+                "description": "A couple rediscovers their love during a vacation on the Irish coast.",
+                "duration": "1h 42m",
+                "progress": 0
+            },
+            {
+                "id": 17,
+                "title": "Thunder Valley",
+                "year": 2023,
+                "rating": "8.6",
+                "genres": ["Western", "Action"],
+                "cast": ["Matthew McConaughey", "Woody Harrelson", "Jessica Chastain"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23567890'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Thunder</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Valley</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23456789'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Thunder Valley</text></svg>",
+                "trailer": null,
+                "description": "Outlaws and lawmen clash in the lawless frontier town of Thunder Valley.",
+                "duration": "2h 08m",
+                "progress": 0
+            },
+            {
+                "id": 18,
+                "title": "Neon Nights",
+                "year": 2024,
+                "rating": "8.3",
+                "genres": ["Crime", "Thriller"],
+                "cast": ["Ryan Gosling", "Emma Stone", "LaLa Land Cast"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23789012'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Neon</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Nights</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23678901'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Neon Nights</text></svg>",
+                "trailer": null,
+                "description": "A detective investigates murders in the neon-lit underworld of Los Angeles.",
+                "duration": "1h 56m",
+                "progress": 0
+            }
+        ],
+        "originals": [
+            {
+                "id": 7,
+                "title": "The Last Kingdom",
+                "year": 2024,
+                "rating": "9.3",
+                "genres": ["Fantasy", "Epic"],
+                "cast": ["Henry Cavill", "Emilia Clarke", "John Krasinski"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "trailer": null,
+                "description": "An epic fantasy series about the final battle between good and evil.",
+                "duration": "55m per episode",
+                "progress": 0
+            },
+            {
+                "id": 8,
+                "title": "Tech Revolution",
+                "year": 2024,
+                "rating": "8.6",
+                "genres": ["Documentary", "Technology"],
+                "cast": ["Neil deGrasse Tyson", "Michio Kaku", "Bill Gates"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "trailer": null,
+                "description": "Exploring how technology is reshaping our world and future.",
+                "duration": "1h 30m",
+                "progress": 0
+            },
+            {
+                "id": 19,
+                "title": "Crimson Tide",
+                "year": 2024,
+                "rating": "9.1",
+                "genres": ["Drama", "War"],
+                "cast": ["Denzel Washington", "Gene Hackman", "Viggo Mortensen"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23901234'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Crimson</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Tide</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23890123'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Crimson Tide</text></svg>",
+                "trailer": null,
+                "description": "Naval officers face moral dilemmas during a tense submarine mission.",
+                "duration": "50m per episode",
+                "progress": 0
+            },
+            {
+                "id": 20,
+                "title": "Galactic Empire",
+                "year": 2024,
+                "rating": "9.4",
+                "genres": ["Sci-Fi", "Space Opera"],
+                "cast": ["Pedro Pascal", "Gina Carano", "Carl Weathers"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "trailer": null,
+                "description": "Rebels fight against an oppressive galactic government across the stars.",
+                "duration": "45m per episode",
+                "progress": 0
+            },
+            {
+                "id": 21,
+                "title": "Urban Legends",
+                "year": 2024,
+                "rating": "8.7",
+                "genres": ["Horror", "Mystery"],
+                "cast": ["Lupita Nyong'o", "Winston Duke", "Elisabeth Moss"],
+                "poster": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='450' viewBox='0 0 300 450'><rect width='300' height='450' fill='%23456123'/><text x='150' y='215' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Urban</text><text x='150' y='235' text-anchor='middle' fill='white' font-size='18' font-family='Arial'>Legends</text></svg>",
+                "backdrop": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'><rect width='1920' height='1080' fill='%23345012'/><text x='960' y='540' text-anchor='middle' fill='white' font-size='60' font-family='Arial'>Urban Legends</text></svg>",
+                "trailer": null,
+                "description": "Anthology series exploring modern urban myths and supernatural encounters.",
+                "duration": "42m per episode",
+                "progress": 0
+            },
+            {
+                "id": 22,
+                "title": "Code Breakers",
+                "year": 2024,
+                "rating": "8.9",
+                "genres": ["Thriller", "Technology"],
+                "cast": ["Rami Malek", "Christian Slater", "Carly Chaikin"],
+                "poster": "https://image.tmdb.org/t/p/w300_and_h450_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w1920_and_h1080_bestv2/9hF30m3AszC81hEol2PjRl9Y8zc.jpg",
+                "trailer": null,
+                "description": "Elite hackers work to prevent cyber attacks on critical infrastructure.",
+                "duration": "48m per episode",
+                "progress": 0
+            }
+        ]
+    }
+    </script>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
